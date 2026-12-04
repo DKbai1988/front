@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Резюме _ Кулумбаев Данияр</title>
     <link rel="stylesheet" href="/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&family=Syncopate:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <section id="data">
@@ -65,15 +71,20 @@
       <form>
         <p><b>Напишите мне</b></p>
         <label for="name"> Имя</label>
-        <input type="text" name="name" /> <br />
+        <input type="text" name="name" class="input-text" /> <br />
         <br />
         <label for="surname">Фамилия</label>
-        <input type="text" name="surname" />
+        <input type="text" name="surname" class="input-text" />
         <br />
         <br />
         <p><b>Сообщение</b></p>
         <p>
-          <textarea rows="10" cols="45" name="text"></textarea>
+          <textarea
+            rows="10"
+            cols="30"
+            name="text"
+            class="input-text"
+          ></textarea>
         </p>
         <p><input type="submit" value="Отправить" id="button" /></p>
       </form>
