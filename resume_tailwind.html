@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+    <link rel="stylesheet" href="/style_1.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #1991d8;
+        --font-courier: "Courier New", Courier, monospace;
+      }
+      @layer components {
+        .button-custom {
+          @apply bg-red-500/95 hover:bg-yellow-300/100 active:bg-green-700 text-white md:underline ms-5 shadow-lg italic lowercase hover:text-black active:text-white;
+        }
+        .button-success {
+          @apply bg-green-700/95 hover:bg-green-800/100 active:bg-green-900 text-white hover:text-black active:text-white;
+        }
+        .button {
+          @apply px-4 rounded-lg pt-1 border-blue-600 border transition duration-500 inline-block;
+        }
+        .button-primary {
+          @apply bg-blue-500 hover:bg-sky-700 active:bg-sky-900 text-white;
+        }
+        .page-link {
+          @apply block bg-white text-primary px-3 py-2 border border-gray-400;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="opacity-0 starting:open:opacity-0 open:opacity-100 mx-auto mt-10 bg-white border border-black rounded-xl p-5"
+      id="exampleModal"
+      popover
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">
+              Вам понравилось мое резюме?
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="button btn-secondary"
+              popovertarget="exampleModal"
+              popoverhide
+            >
+              Нет
+            </button>
+            <button
+              type="button"
+              class="button button-success"
+              popovertarget="exampleModal"
+              popoverhide
+              aria-label="Close"
+            >
+              Да
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <header class="bg-gray-300 text-black font-mono p-4 rounded-lg mt-2">
+      <div class="flex flex-row">
+        <div class="basis-64">
+          <img src="/картинки/Daniyar.jpg" width="200" height="200" />
+        </div>
+        <div class="basis-64 py-15">
+          <p class="text-2xl font-bold">Кулумбаев Данияр</p>
+        </div>
+      </div>
+    </header>
+    <main class="container mx-auto px-4">
+      <div class="grid grid-cols-12 gap-4 m-2">
+        <div class="col-span-12 md:col-span-3 rounded-sm bg-blue-100">
+          <button
+            class="button button-success inline-block btn-sm px-5 py-2 m-2"
+            popovertarget="exampleModal"
+          >
+            Оцените мое резюме
+          </button>
+          <section class="bg-neutral-primary">
+            <div class="py-8 lg:py-16 px-4 mx-auto max-w-2xl">
+              <h2
+                class="mb-4 text-3xl md:text-4xl tracking-tight font-semibold text-center text-heading"
+              >
+                Напишите мне
+              </h2>
+              <form action="#" class="space-y-8">
+                <label
+                  for="email-input-1"
+                  class="block mb-2.5 text-sm font-medium text-heading"
+                  >Ваша электронная почта</label
+                >
+                <div class="relative">
+                  <div
+                    class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none"
+                  >
+                    <svg
+                      class="w-4 h-4 text-body"
+                      aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                        d="m3.5 5.5 7.893 6.036a1 1 0 0 0 1.214 0L20.5 5.5M4 19h16a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Z"
+                      />
+                    </svg>
+                  </div>
+                  <input
+                    type="text"
+                    id="email-input-1"
+                    class="block w-full ps-9 px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-4 focus:ring-brand-medium shadow-xs placeholder:text-body"
+                    placeholder="name@flowbite.com"
+                    required
+                  />
+                </div>
+                <label
+                  for="subject-input-1"
+                  class="block mb-2.5 text-sm font-medium text-heading"
+                  >Тема</label
+                >
+                <div class="relative">
+                  <div
+                    class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none"
+                  >
+                    <svg
+                      class="w-4 h-4 text-body"
+                      aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="m4.988 19.012 5.41-5.41m2.366-6.424 4.058 4.058-2.03 5.41L5.3 20 4 18.701l3.355-9.494 5.41-2.029Zm4.626 4.625L12.197 6.61 14.807 4 20 9.194l-2.61 2.61Z"
+                      />
+                    </svg>
+                  </div>
+                  <input
+                    type="text"
+                    id="subject-input-1"
+                    class="block w-full ps-9 px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-4 focus:ring-brand-medium shadow-xs placeholder:text-body"
+                    placeholder="Укажите тему сообщения"
+                  />
+                </div>
+                <div class="sm:col-span-2">
+                  <label
+                    for="message-input-1"
+                    class="block mb-2.5 text-sm font-medium text-heading"
+                    >Ваше сообщение</label
+                  >
+                  <textarea
+                    id="message-input-1"
+                    rows="4"
+                    class="bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-4 focus:ring-brand-medium block w-full p-3.5 shadow-xs placeholder:text-body"
+                    placeholder="Напишите Ваше сообщение"
+                  ></textarea>
+                </div>
+                <div class="flex items-center mt-6 space-x-4">
+                  <button
+                    type="submit"
+                    class="button button-success inline-flex items-center text-white bg-brand hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none"
+                  >
+                    Отправить сообщение
+                    <svg
+                      class="w-4 h-4 ms-1.5 -me-0.5 rtl:-rotate-90 rotate-90"
+                      aria-hidden="true"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="m12 18-7 3 7-18 7 18-7-3Zm0 0v-5"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </section>
+        </div>
+        <div class="col-span-12 md:col-span-9 bg-sky-100 rounded-sm">
+          <section>
+            <h2 class="text-3xl font-bold">Образование</h2>
+            <ul>
+              <li>
+                <b>1995 г. - 2006 г.</b> <em>Казахсткая средняя школа</em> №8
+              </li>
+              <li>
+                <b>2006 г. - 2010 г.</b>
+                <em>Алматинский институт энергетики и связи</em>
+              </li>
+            </ul>
+          </section>
+          <hr />
+          <section id="work-link">
+            <h2 class="text-3xl font-bold">Опыт работы</h2>
+            <ul>
+              <li>
+                <b>2010 г. - 2014 г.</b> <em>ТОО "Тополь"</em> <br />
+                <a href="https://www.topol.kz">www.topol.kz</a>
+              </li>
+              <li>
+                <b>2014 г. - по настоящее время.</b> <em>ТОО "HASEL"</em>
+                <br />
+                <a href="https://www.hasel.kz" id="hasel">www.hasel.kz</a>
+              </li>
+            </ul>
+          </section>
+          <hr />
+          <section>
+            <h2 class="text-3xl font-bold">Занение языков</h2>
+            <ul>
+              <li><em>Казахский язык - Родной</em></li>
+              <li><em>Русский язык - В соврешенстве</em></li>
+              <li><em>Английский язык - Базовый уровень</em></li>
+            </ul>
+          </section>
+          <hr />
+          <section>
+            <h2 class="text-3xl font-bold">Навыки</h2>
+            <ul>
+              <li><em>Хорошо разбираюсь в технике</em></li>
+              <li><em>Легко воспринимаю материал</em></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>
